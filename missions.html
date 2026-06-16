@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmos Odyssey | Space Missions - Tech and Exploration</title>
+  <meta name="description" content="Follow the pathways of humanity's greatest voyages into space. Learn about Voyager, the James Webb Space Telescope, and robotic Mars rovers.">
+  
+  <!-- Google Fonts Connection: Orbitron for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS Stylesheet Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       SITE HEADER & MAIN NAVIGATION BAR
+       ========================================== -->
+  <header class="site-header" id="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span>COSMOS</span> ODYSSEY
+      </a>
+      
+      <!-- Interlinked Site Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navbar-links">
+          <li><a href="index.html" id="nav-home">Home</a></li>
+          <li><a href="solar-system.html" id="nav-solar">Solar System</a></li>
+          <li><a href="galaxies.html" id="nav-galaxies">Galaxies & Nebulae</a></li>
+          <li><a href="missions.html" class="active" id="nav-missions">Space Missions</a></li>
+          <li><a href="colonization.html" id="nav-colonization">Future Colonization</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="container" id="main-content">
+    
+    <!-- Title Section & Narrative -->
+    <header class="missions-timeline" id="missions-header">
+      <h1>Voyages of Discovery</h1>
+      
+      <div class="glass-panel" style="margin-top: 2rem;">
+        <div class="missions-header-split">
+          <div class="info-block">
+            <p>
+              Since the dawn of the space age with the launch of Sputnik 1 in 1957, humanity has actively worked to expand its sphere of influence beyond Earth's atmosphere. Early milestones like the historic Apollo Moon landings demonstrated our physical ability to reach other worlds. Following those initial steps, robotic spacecraft took up the torch of exploration, traveling to the outer reaches of the solar system. Voyagers 1 and 2, launched in 1977, provided detailed maps of the gas giants and have now crossed the heliopause into the uncharted territory of interstellar space, carrying a message of peace from Earth.
+            </p>
+            <p>
+              Today, space technology has evolved into a global, cooperative science. Modern space observatories examine the electromagnetic spectrum to watch galaxies forming at the edge of the observable universe, while automated landers and rovers investigate the physical composition of our planetary neighbors. These missions require extraordinary engineering—combining cryogenic coolers, autonomous AI navigation, and solar power arrays that operate in extreme heat and cold. The knowledge gained from these missions prepares us for the next major step: sending crewed missions back to the Moon and eventually to Mars.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mission Spotlight 1: James Webb Telescope -->
+    <section class="mission-spotlight-card" id="spotlight-jwst">
+      <div class="mission-spotlight-img">
+        <img src="images/mission_telescope.png" alt="A rendering of the James Webb Space Telescope orbiting above Earth with solar shield deployed" class="premium-image">
+      </div>
+      <div class="mission-spotlight-content">
+        <h2>James Webb Space Telescope (JWST)</h2>
+        <p>
+          Launched on Christmas Day 2021, the James Webb Space Telescope is the largest, most powerful space science observatory ever built. Positioned at the Second Lagrange Point (L2), nearly 1.5 million kilometers from Earth, JWST uses a massive gold-plated beryllium mirror to capture infrared light from cosmic objects.
+        </p>
+        <p>
+          Because infrared light penetrates cosmic dust, JWST allows astronomers to see the very first stars and galaxies formed after the Big Bang. It also analyses the chemical compositions of atmospheres surrounding distant exoplanets, searching for signs of water, methane, and potential biosignatures.
+        </p>
+        <a href="https://webb.nasa.gov/" target="_blank" rel="noopener noreferrer" class="btn-glow" id="link-jwst-learn">JWST Operations</a>
+      </div>
+    </section>
+
+    <!-- Mission Spotlight 2: Mars Rovers -->
+    <section class="mission-spotlight-card" id="spotlight-rovers">
+      <div class="mission-spotlight-img">
+        <img src="images/mission_rover.png" alt="A high-tech robotic rover drilling into the red Martian soil with cliffs in background" class="premium-image">
+      </div>
+      <div class="mission-spotlight-content">
+        <h2>Robotic Surface Explorers: Mars Rovers</h2>
+        <p>
+          Rovers like Curiosity and Perseverance are mobile laboratories traversing the Martian landscape. Driven by radioisotope power sources, these robotic systems search for ancient biosignatures in dry lake beds and river deltas.
+        </p>
+        <p>
+          Equipped with drills, ground-penetrating radar, and lasers to vaporize rock samples, the rovers are collecting core samples that will be returned to Earth by a future mission. They also carry equipment to test technologies, such as converting Martian carbon dioxide into oxygen, preparing the path for human footsteps.
+        </p>
+        <a href="https://mars.nasa.gov/" target="_blank" rel="noopener noreferrer" class="btn-glow" id="link-mars-learn">Mars Missions</a>
+      </div>
+    </section>
+
+    <!-- External Missions Portal Links -->
+    <section class="glass-panel" id="missions-resources">
+      <h2>Active Spacecraft Hubs</h2>
+      <p>
+        Stay updated on active satellite operations, robotic launches, and deep space communication telemetry by visiting the <a href="https://www.jpl.nasa.gov/missions" target="_blank" rel="noopener noreferrer" class="external-link" id="link-jpl-missions">NASA JPL Mission Page</a> or exploring ESA's project schedule at the <a href="https://www.esa.int/Science_Exploration/Space_Science" target="_blank" rel="noopener noreferrer" class="external-link" id="link-esa-missions">ESA Space Science Portal</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer" id="main-footer">
+    <div class="footer-content">
+      <div class="footer-links" id="footer-navigation">
+        <a href="index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Galaxies & Nebulae</a>
+        <a href="missions.html">Space Missions</a>
+        <a href="colonization.html">Future Colonization</a>
+      </div>
+     
+    </div>
+  </footer>
+
+</body>
+</html>

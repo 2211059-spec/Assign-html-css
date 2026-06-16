@@ -1,0 +1,723 @@
+/* ==========================================================================
+   COLOR VARIABLES & GLOBAL TOKENS (LIGHT THEME)
+   ========================================================================== */
+:root {
+  /* Color Palette - Light Space Lab Theme */
+  --bg-deep: #f8fafc;         
+  --bg-nebula-glow: radial-gradient(circle at 50% 50%, #ffffff 0%, #cbd5e1 100%);
+  --bg-glass: rgba(255, 255, 255, 0.75); 
+  --border-glass: rgba(2, 132, 199, 0.25); 
+  --border-glass-purple: rgba(124, 58, 237, 0.25); 
+  
+  /* Accent Colors - High contrast for light background */
+  --color-cyan: #0284c7;       
+  --color-purple: #7c3aed;    
+  --color-white: #0f172a;      
+  --color-text-main: #334155;  
+  --color-text-muted: #64748b;
+  --color-card-bg: rgba(255, 255, 255, 0.85);
+
+  /* Fonts */
+  --font-heading: 'Orbitron', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Shadows & Glows */
+  --shadow-neon-cyan: 0 4px 15px rgba(2, 132, 199, 0.15);
+  --shadow-neon-purple: 0 4px 15px rgba(124, 58, 237, 0.15);
+  --shadow-panel: 0 10px 32px 0 rgba(148, 163, 184, 0.18);
+  
+  /* Spacing */
+  --transition-speed: 0.3s;
+}
+
+/* ==========================================================================
+   CSS RESET & BASE STYLES
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-deep);
+  background-image: var(--bg-nebula-glow);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-attachment: fixed;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(2, 132, 199, 0.3);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(2, 132, 199, 0.6);
+}
+
+/* ==========================================================================
+   TYPOGRAPHY
+   ========================================================================== */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  letter-spacing: 2px;
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--color-white) 30%, var(--color-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid var(--color-cyan);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  margin-bottom: 1.2rem;
+  font-size: 1.05rem;
+  font-weight: 400; /* Adjusted for better visibility on light background */
+}
+
+/* ==========================================================================
+   LAYOUT CONTAINERS
+   ========================================================================== */
+.container {
+  width: 92%;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+}
+
+/* Sticky Navigation Header with Light Glassmorphism */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-glass);
+  box-shadow: 0 4px 20px rgba(148, 163, 184, 0.12);
+}
+
+.nav-container {
+  width: 92%;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 1.2rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Design */
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-decoration: none;
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo span {
+  color: var(--color-cyan);
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+  transition: all var(--transition-speed) ease;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--color-cyan);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-cyan);
+  transition: all var(--transition-speed) ease;
+  transform: translateX(-50%);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 80%;
+}
+
+/* Footer Styling */
+.site-footer {
+  background-color: #f1f5f9; /* Soft light slate background */
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 3rem 0;
+  margin-top: 5rem;
+  text-align: center;
+}
+
+.footer-content {
+  width: 92%;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-links a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color var(--transition-speed) ease;
+}
+
+.footer-links a:hover {
+  color: var(--color-cyan);
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   REUSABLE UI COMPONENTS
+   ========================================================================== */
+
+/* Glassmorphic Panel Container */
+.glass-panel {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-panel);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2.5rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.glass-panel:hover {
+  border-color: rgba(2, 132, 199, 0.5);
+  box-shadow: var(--shadow-panel), 0 10px 30px rgba(2, 132, 199, 0.08);
+}
+
+/* Glass panel variant with purple theme */
+.glass-panel-purple {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass-purple);
+  box-shadow: var(--shadow-panel);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2.5rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.glass-panel-purple:hover {
+  border-color: rgba(124, 58, 237, 0.5);
+  box-shadow: var(--shadow-panel), 0 10px 30px rgba(124, 58, 237, 0.08);
+}
+
+/* CTA & Link Buttons with Glowing Hover */
+.btn-glow {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--color-cyan) 0%, #0369a1 100%);
+  color: #ffffff; /* White text for contrast */
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  box-shadow: var(--shadow-neon-cyan);
+  transition: all var(--transition-speed) ease;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.btn-glow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 20px rgba(2, 132, 199, 0.4);
+  color: #ffffff;
+}
+
+.btn-glow-secondary {
+  display: inline-block;
+  background: transparent;
+  color: var(--color-cyan);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  border: 1px solid var(--color-cyan);
+  transition: all var(--transition-speed) ease;
+  margin-top: 1rem;
+  margin-left: 1rem;
+}
+
+.btn-glow-secondary:hover {
+  background: rgba(2, 132, 199, 0.08);
+  box-shadow: var(--shadow-neon-cyan);
+  transform: translateY(-3px);
+}
+
+/* External Link Icons */
+.external-link {
+  color: var(--color-cyan);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-speed) ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.external-link:hover {
+  color: var(--color-purple);
+  text-decoration: underline;
+}
+
+/* Premium Rounded Images with Shadow Glows */
+.premium-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(148, 163, 184, 0.25);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: transform var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.premium-image:hover {
+  transform: scale(1.02);
+  border-color: var(--color-cyan);
+}
+
+/* ==========================================================================
+   PAGE-SPECIFIC LAYOUTS
+   ========================================================================== */
+
+/* --- HOME PAGE (Index) --- */
+.hero-section {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  padding: 3rem 0;
+}
+
+.hero-text {
+  flex: 1.2;
+}
+
+.hero-image-container {
+  flex: 1;
+}
+
+.home-split-row {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.home-split-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.home-split-text {
+  flex: 1;
+}
+
+.home-split-image {
+  flex: 1;
+}
+
+/* --- SOLAR SYSTEM PAGE (Uses display: grid) --- */
+.grid-showcase-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* Planets grid utilizing grid-template-columns and gaps */
+.planets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.planet-card {
+  background: var(--color-card-bg);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(148, 163, 184, 0.15);
+  transition: all var(--transition-speed) ease;
+}
+
+.planet-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-cyan);
+  box-shadow: 0 12px 30px rgba(2, 132, 199, 0.2);
+}
+
+.planet-card-image-box {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.planet-card-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-speed) ease;
+}
+
+.planet-card:hover .planet-card-image-box img {
+  transform: scale(1.05);
+}
+
+.planet-card-content {
+  padding: 1.8rem;
+}
+
+.planet-card-content h3 {
+  font-family: var(--font-heading);
+  color: var(--color-white);
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.planet-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-color: rgba(2, 132, 199, 0.12);
+  color: var(--color-cyan);
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+}
+
+.planet-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.planet-details-table td {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.planet-details-table td.label {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.planet-details-table td.value {
+  text-align: right;
+  color: var(--color-white);
+}
+
+/* --- GALAXIES PAGE (Uses display: flex) --- */
+.flex-showcase-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.galaxies-flex-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  margin-bottom: 4rem;
+}
+
+.galaxy-flex-item {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass-purple);
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: var(--shadow-panel);
+}
+
+.galaxy-flex-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.galaxy-flex-content {
+  flex: 1.2;
+}
+
+.galaxy-flex-image {
+  flex: 1;
+  max-width: 450px;
+}
+
+.stat-badge-flex {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat-badge {
+  background: rgba(124, 58, 237, 0.1);
+  color: #6d28d9;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  padding: 0.4rem 1rem;
+  border-radius: 30px;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* --- MISSIONS PAGE --- */
+.missions-timeline {
+  margin: 3rem auto;
+  position: relative;
+  max-width: 900px;
+}
+
+.missions-header-split {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.missions-header-split .info-block {
+  flex: 1;
+}
+
+.missions-header-split .image-block {
+  flex: 1;
+}
+
+.mission-spotlight-card {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  background: var(--color-card-bg);
+  border: 1px solid rgba(2, 132, 199, 0.2);
+  padding: 2.5rem;
+  border-radius: 16px;
+  margin-bottom: 3rem;
+  box-shadow: var(--shadow-panel);
+}
+
+.mission-spotlight-img {
+  flex: 1;
+  max-width: 400px;
+}
+
+.mission-spotlight-content {
+  flex: 1.3;
+}
+
+/* --- COLONIZATION PAGE --- */
+.colonization-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+}
+
+.colonization-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.colony-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.colony-card-image {
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(148, 163, 184, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.colony-card-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* External Resources block */
+.resources-panel {
+  text-align: center;
+  padding: 3rem;
+  border-radius: 16px;
+  background: radial-gradient(circle at top right, rgba(2, 132, 199, 0.05), transparent);
+}
+
+.resources-grid {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.resource-card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 250px;
+  transition: all var(--transition-speed) ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-cyan);
+  background: rgba(2, 132, 199, 0.05);
+  box-shadow: 0 4px 15px rgba(2, 132, 199, 0.1);
+}
+
+.resource-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.resource-card p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Media Queries)
+   ========================================================================== */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .home-split-row,
+  .home-split-row.reverse,
+  .galaxy-flex-item,
+  .galaxy-flex-item.reverse,
+  .missions-header-split,
+  .mission-spotlight-card,
+  .colonization-grid {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .colonization-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .galaxy-flex-image,
+  .mission-spotlight-img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  .glass-panel,
+  .glass-panel-purple,
+  .galaxy-flex-item {
+    padding: 1.5rem;
+  }
+
+  .planets-grid {
+    grid-template-columns: 1fr;
+  }
+}

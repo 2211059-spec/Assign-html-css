@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmos Odyssey | Galaxies & Nebulae - Deep Space Wonders</title>
+  <meta name="description" content="Peer into deep space to observe majestic spiral galaxies and cosmic star nurseries. Learn about light-years, stellar dust, and black holes.">
+  
+  <!-- Google Fonts Connection: Orbitron for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS Stylesheet Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       SITE HEADER & MAIN NAVIGATION BAR
+       ========================================== -->
+  <header class="site-header" id="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span>COSMOS</span> ODYSSEY
+      </a>
+      
+      <!-- Interlinked Site Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navbar-links">
+          <li><a href="index.html" id="nav-home">Home</a></li>
+          <li><a href="solar-system.html" id="nav-solar">Solar System</a></li>
+          <li><a href="galaxies.html" class="active" id="nav-galaxies">Galaxies & Nebulae</a></li>
+          <li><a href="missions.html" id="nav-missions">Space Missions</a></li>
+          <li><a href="colonization.html" id="nav-colonization">Future Colonization</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="container" id="main-content">
+    
+    <!-- Page Header and Scientific Paragraphs -->
+    <header class="flex-showcase-title" id="galaxies-header">
+      <h1>Deep Space Treasures</h1>
+      <div class="glass-panel-purple" style="text-align: left; margin-top: 2rem;">
+        <p>
+          Beyond the boundaries of our solar system, the cosmos unfolds into incomprehensible scales of distance and beauty. A galaxy is a massive, gravitationally bound system consisting of stars, stellar remnants, interstellar gas, dust, and dark matter. The universe contains trillions of galaxies of varying shapes and sizes, from dwarf galaxies with a few tens of millions of stars to giants with a hundred trillion stars. Galaxies are broadly classified by their visual morphology, including majestic spiral structures with sweeping star-filled arms, elliptical structures resembling featureless glowing spheres, and irregular shapes distorted by gravitational interactions.
+        </p>
+        <p>
+          Interspersed within and between these galactic structures are nebulae—enormous, glowing clouds of interstellar gas and dust. Some nebulae represent the birthplaces of stars, where massive pockets of hydrogen and helium gas collapse under their own gravity to form new stellar systems and protoplanetary disks. Other nebulae are the markers of stellar death, created when massive stars run out of nuclear fuel and explode as supernovas, ejecting heavy synthesized elements back into space. These elements form the raw materials for future generations of stars and habitable planets.
+        </p>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         DEEP SPACE FEATURE (UTILIZING DISPLAY: FLEX)
+         ========================================== -->
+    <section class="galaxies-flex-container" id="deep-space-showcase">
+      
+      <!-- Flex Item 1: Spiral Galaxies -->
+      <article class="galaxy-flex-item" id="flex-spiral-galaxy">
+        <div class="galaxy-flex-content">
+          <h2>Spiral Galaxies</h2>
+          <p>
+            Spiral galaxies, such as our own Milky Way and the Andromeda Galaxy, are characterized by a rotating flat disk of stars, gas, and dust surrounding a dense central concentration of stars known as the bulge. The arms extending outward from the bulge contain high amounts of gas and active star-formation regions, glowing with the light of young, hot, blue stars.
+          </p>
+          <p>
+            The spiral structure is maintained by density wave theory, where star-forming material moves through zones of high density. As gas passes through these waves, it is compressed, triggering bursts of star birth. At the core of almost every large spiral galaxy resides a supermassive black hole, whose gravity shapes the dynamics of the nuclear star clusters.
+          </p>
+          <!-- Flex aligned badges -->
+          <div class="stat-badge-flex">
+            <span class="stat-badge">Classification: Spiral</span>
+            <span class="stat-badge">Milky Way Size: 100,000 ly</span>
+            <span class="stat-badge">Stars: ~400 Billion</span>
+          </div>
+        </div>
+        
+        <!-- Galaxy Image -->
+        <div class="galaxy-flex-image">
+          <img src="images/galaxy_spiral.png" alt="A glowing spiral galaxy in deep space with millions of stars rotating around a bright center" class="premium-image">
+        </div>
+      </article>
+
+      <!-- Flex Item 2: Stellar Nebulae (Uses 'reverse' class to swap layout order) -->
+      <article class="galaxy-flex-item reverse" id="flex-stellar-nebula">
+        <div class="galaxy-flex-content">
+          <h2>Stellar Nurseries & Nebulae</h2>
+          <p>
+            Nebulae are the cosmic engines of galactic evolution, housing the dense molecular clouds where stellar nurseries are forged. In these cold regions of space, hydrogen atoms combine into molecules, and gravity begins to group gas together into dense cores. These cores contract, heat up, and eventually ignite nuclear fusion, giving birth to young protostars.
+          </p>
+          <p>
+            The ionizing ultraviolet radiation from these newly formed stars shines upon the surrounding gas, causing the nebula to glow with fluorescent light. Colors in nebulae correspond to chemical elements: reddish glows signify hydrogen gas, green-blue signifies oxygen, and sulfur provides deep golden tones. These regions showcase the recycling of matter that makes life possible.
+          </p>
+          <!-- Flex aligned badges -->
+          <div class="stat-badge-flex">
+            <span class="stat-badge">Types: Emission & Reflection</span>
+            <span class="stat-badge">Primary Gas: Hydrogen</span>
+            <span class="stat-badge">Telescopes: JWST & Hubble</span>
+          </div>
+        </div>
+        
+        <!-- Nebula Image -->
+        <div class="galaxy-flex-image">
+          <img src="images/nebula_pillars.png" alt="A towering nebula with pillars of cosmic dust and gas glowing in deep purple and cyan" class="premium-image">
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Additional Observational Resources Panel -->
+    <section class="glass-panel" id="galaxies-resources">
+      <h2>Deep Space Observatories</h2>
+      <p>
+        The images we study are captured by massive space telescopes placed above Earth's atmospheric distortion. Explore high-resolution deep-space catalogs and discoveries at the <a href="https://hubblesite.org/" target="_blank" rel="noopener noreferrer" class="external-link" id="link-hubble-external">NASA Hubble Space Telescope Website</a> or read about spectroscopic science updates on the <a href="https://webbtelescope.org/" target="_blank" rel="noopener noreferrer" class="external-link" id="link-jwst-external">James Webb Space Telescope Portal</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer" id="main-footer">
+    <div class="footer-content">
+      <div class="footer-links" id="footer-navigation">
+        <a href="index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Galaxies & Nebulae</a>
+        <a href="missions.html">Space Missions</a>
+        <a href="colonization.html">Future Colonization</a>
+      </div>
+     
+    </div>
+  </footer>
+
+</body>
+</html>

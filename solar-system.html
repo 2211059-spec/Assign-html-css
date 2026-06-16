@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmos Odyssey | Solar System - Planets and Neighborhood</title>
+  <meta name="description" content="Explore our planetary neighborhood, from the dusty red valleys of Mars to the gorgeous rings of Saturn. Learn about planetary stats, orbits, and ring systems.">
+  
+  <!-- Google Fonts Connection: Orbitron for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS Stylesheet Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       SITE HEADER & MAIN NAVIGATION BAR
+       ========================================== -->
+  <header class="site-header" id="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span>COSMOS</span> ODYSSEY
+      </a>
+      
+      <!-- Interlinked Site Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navbar-links">
+          <li><a href="index.html" id="nav-home">Home</a></li>
+          <li><a href="solar-system.html" class="active" id="nav-solar">Solar System</a></li>
+          <li><a href="galaxies.html" id="nav-galaxies">Galaxies & Nebulae</a></li>
+          <li><a href="missions.html" id="nav-missions">Space Missions</a></li>
+          <li><a href="colonization.html" id="nav-colonization">Future Colonization</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="container" id="main-content">
+    
+    <!-- Page Header and Scientific Paragraphs -->
+    <header class="grid-showcase-title" id="solar-header">
+      <h1>Our Planetary Neighborhood</h1>
+      <div class="glass-panel" style="text-align: left; margin-top: 2rem;">
+        <p>
+          The solar system is a gravitationally bound system consisting of the Sun and the objects that orbit it, either directly or indirectly. Formed approximately 4.6 billion years ago from the gravitational collapse of a giant interstellar molecular cloud, our neighborhood consists of eight major planets categorized into terrestrial rocky worlds (Mercury, Venus, Earth, Mars) and gaseous giants (Jupiter, Saturn, Uranus, Neptune). Beyond these planets lie regions of icy bodies, asteroid belts, and dwarf planets, representing remnants of the early solar system's planetary accretion disk.
+        </p>
+        <p>
+          Each planet in our system is a distinct, complex world. Understanding these bodies helps scientists answer fundamental questions about solar system formation, the origins of organic chemistry, and the likelihood of discovering habitable environments outside of Earth. Through advanced robotic probes, spacecraft, and spectroscopic telescopes, humanity has unlocked detailed atmospheric maps and geological histories of these distant spheres, revealing active surface processes, massive weather systems, and the potential for liquid subsurface oceans on moons like Europa and Enceladus.
+        </p>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         PLANETS CARD SHOWCASE (UTILIZING DISPLAY: GRID)
+         ========================================== -->
+    <section class="planets-grid" id="planets-showcase">
+      
+      <!-- Planet Card 1: Mars (Rocky Planet) -->
+      <article class="planet-card" id="card-mars">
+        <div class="planet-card-image-box">
+          <img src="images/solar_mars.png" alt="Close up high resolution image of the planet Mars showing polar ice cap and canyons">
+        </div>
+        <div class="planet-card-content">
+          <h3>Mars <span class="planet-tag">Terrestrial</span></h3>
+          <p>
+            Mars, often called the Red Planet, is a cold, desert world covered in iron-oxide dust. It possesses a thin atmosphere, polar ice caps, and remnants of ancient water channels, making it the primary target for human colonization.
+          </p>
+          <!-- Planetary Specifications Table -->
+          <table class="planet-details-table">
+            <tbody>
+              <tr>
+                <td class="label">Distance from Sun</td>
+                <td class="value">227.9 Million km</td>
+              </tr>
+              <tr>
+                <td class="label">Gravity</td>
+                <td class="value">3.721 m/s² (38% of Earth)</td>
+              </tr>
+              <tr>
+                <td class="label">Moons</td>
+                <td class="value">2 (Phobos & Deimos)</td>
+              </tr>
+              <tr>
+                <td class="label">Day Duration</td>
+                <td class="value">24h 37m 22s</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Planet Card 2: Saturn (Gas Giant) -->
+      <article class="planet-card" id="card-saturn">
+        <div class="planet-card-image-box">
+          <img src="images/solar_saturn.png" alt="Planet Saturn with its prominent rings glowing against a starry background">
+        </div>
+        <div class="planet-card-content">
+          <h3>Saturn <span class="planet-tag">Gas Giant</span></h3>
+          <p>
+            Saturn is the second-largest planet in the solar system, famous for its magnificent, complex ring system composed of billions of ice particles, rocky debris, and cosmic dust swirling in orbits.
+          </p>
+          <!-- Planetary Specifications Table -->
+          <table class="planet-details-table">
+            <tbody>
+              <tr>
+                <td class="label">Distance from Sun</td>
+                <td class="value">1.434 Billion km</td>
+              </tr>
+              <tr>
+                <td class="label">Gravity</td>
+                <td class="value">10.44 m/s² (106% of Earth)</td>
+              </tr>
+              <tr>
+                <td class="label">Moons</td>
+                <td class="value">146 (including Titan)</td>
+              </tr>
+              <tr>
+                <td class="label">Ring System</td>
+                <td class="value">7 Main Rings (A to G)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Additional Scientific Resources Panel -->
+    <section class="glass-panel" id="solar-resources">
+      <h2>Additional Planetary Data</h2>
+      <p>
+        Planetary scientific research is constantly updated as new missions gather data. For real-time updates and astronomical data sheets on the solar system, visit the <a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener noreferrer" class="external-link" id="link-nasa-solar">NASA Solar System Exploration Portal</a> or review planetary charts at <a href="https://www.space.com/science-astronomy" target="_blank" rel="noopener noreferrer" class="external-link" id="link-space-solar">Space.com Astronomy Section</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer" id="main-footer">
+    <div class="footer-content">
+      <div class="footer-links" id="footer-navigation">
+        <a href="index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Galaxies & Nebulae</a>
+        <a href="missions.html">Space Missions</a>
+        <a href="colonization.html">Future Colonization</a>
+      </div>
+      
+    </div>
+  </footer>
+
+</body>
+</html>
